@@ -1,7 +1,13 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   async redirects() {
-    return [];
+    return [
+      {
+        source: '/pewal/privacy',
+        destination: '/products/pewal/privacy',
+        permanent: true,
+      },
+    ];
   },
 
   async headers() {
