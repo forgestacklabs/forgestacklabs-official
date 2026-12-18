@@ -1,7 +1,7 @@
 # Privacy Policy — PEWAL
 
 **Effective Date:** December 16, 2026  
-**Last Updated:** December 16, 2026  
+**Last Updated:** December 17, 2026  
 **Published By:** Forgestack Labs LLP (LLPIN: ACU-3315), Mangaluru, Karnataka, India  
 **Application Scope:** PEWAL Android Application (`com.forgestacklabs.pewal`) and PEWAL Windows Owner Dashboard (Phase 1 — Financial & Field Operations Release)  
 **Support & Privacy Contact:** support@forgestacklabs.com
@@ -26,8 +26,8 @@ This Privacy Policy applies to authorized personnel (such as business owners, ad
 
 PEWAL collects only the minimum data necessary to operate your organization's project ledger, enable offline-first field synchronization, and secure authorized accounts:
 
-* **Account & Authentication Data:** User name, assigned role (e.g., Owner/Administrator or Field Supervisor), organization/account identifier, securely hashed PIN/authentication credentials, session tokens, and server-side token revocation records.
-* **Business & Project Ledger Data:** Operational records entered by authorized personnel on behalf of their organization, including project records, expenses, worker attendance counts, manager and worker advances, payment settlements, notes, and synchronization/audit timestamps.
+* **Account & Authentication Data:** User name, employee/login identifier, assigned role (e.g., Owner/Administrator or Field Supervisor), organization/account identifier, securely hashed PIN/authentication credentials, session tokens, and server-side token revocation records.
+* **Business & Project Ledger Data:** Operational records entered by authorized personnel on behalf of their organization, including project records, expenses, worker names and attendance counts, manager and worker advances, payment settlements, notes, and synchronization/audit timestamps.
 * **Technical, Sync & Security Data:** Offline outbox synchronization state, authentication rate-limiting counters, edge security metadata (such as IP-based geographic/WAF access controls), and strictly local diagnostic logs used to maintain service reliability and prevent unauthorized access.
 * **Support Communications:** Information you voluntarily provide when contacting **support@forgestacklabs.com** for technical assistance, account inquiries, or privacy requests.
 
@@ -52,15 +52,15 @@ We do **not** sell, rent, trade, or share personal data for advertising, marketi
 
 ---
 
-## 4. Infrastructure Sub-Processors & Cross-Border Processing
+## 4. Infrastructure Sub-Processors, Distribution & Cross-Border Processing
 
-To deliver and secure PEWAL, we engage vetted third-party infrastructure providers bound by strict security and confidentiality obligations:
+To deliver, host, and secure PEWAL, we engage vetted third-party providers bound by strict security and confidentiality obligations:
 
-* **Cloudflare, Inc.:** Edge API delivery, HTTPS/TLS encryption, geographic/WAF security enforcement, and authentication rate limiting.
-* **PingCAP (TiDB Cloud):** Managed relational database infrastructure storing operational and authentication records.
-* **Google LLC (Google Play):** Distribution of the PEWAL Android application under Google Play's standard terms.
+* **Cloudflare, Inc.:** Edge API delivery, HTTPS/TLS encryption, India-only geographic/WAF access controls, and authentication rate limiting.
+* **PingCAP (TiDB Cloud):** Managed relational database infrastructure storing operational and authentication records, hosted on AWS in the United States (us-east-1).
+* **Google LLC (Google Play):** Distribution of the PEWAL Android application under Google Play's standard terms (Google Play does not receive or process PEWAL financial ledger records).
 
-These providers process data solely to host, deliver, and secure PEWAL and are prohibited from using PEWAL data for their own marketing purposes. Where infrastructure processing involves transferring data outside India, such transfers are conducted in compliance with **Section 16 of the DPDP Act, 2023**, and data is not transferred to any country or territory restricted by the Central Government of India.
+Infrastructure providers process data solely to host, deliver, and secure PEWAL and are prohibited from using PEWAL data for their own marketing purposes. Although API access is restricted to India, database storage and edge routing involve cross-border processing outside India (including in the United States). All cross-border transfers are conducted in compliance with Section 16 of the DPDP Act, 2023, and data is not transferred to any country or territory restricted by the Central Government of India.
 
 ---
 
@@ -69,15 +69,15 @@ These providers process data solely to host, deliver, and secure PEWAL and are p
 In compliance with the DPDP Act's requirement for reasonable security safeguards, we maintain technical and organizational measures designed to protect data against unauthorized access, loss, or alteration:
 
 * **Encryption in Transit:** All communication between PEWAL clients and backend APIs is encrypted via HTTPS/TLS.
-* **Device Credential Protection:** Access tokens and sensitive local session data are stored using OS-protected secure storage (Android Keystore / Windows Credential Manager).
-* **Least-Privilege Controls:** Database runtime access is restricted to strictly required operations, authentication credentials are stored in hashed form, and sign-out triggers server-side token revocation.
-* **Personal Data Breach Notification:** In the event of a personal data breach affecting PEWAL, Forgestack Labs LLP will promptly investigate, take containment and remediation measures, and notify affected client organizations, Data Principals, and the Data Protection Board of India in accordance with the DPDP Act, 2023 and applicable rules.
+* **Device Credential & Local Data Protection:** Access tokens and sensitive local session data are stored using OS-protected secure storage (Android Keystore / Windows Credential Manager), and local offline ledger records on Android are protected with AES-256 database encryption (SQLCipher).
+* **Least-Privilege Controls:** Database runtime access is restricted to strictly required operations, authentication credentials are stored in hashed form, and online sign-out triggers server-side token revocation.
+* **Personal Data Breach Notification:** In the event of a personal data breach affecting PEWAL, Forgestack Labs LLP will promptly investigate, take containment and remediation measures, and notify affected client organizations—and, where Forgestack Labs LLP acts as Data Fiduciary, affected Data Principals and the Data Protection Board of India—in accordance with the DPDP Act, 2023 and applicable rules.
 
 ---
 
 ## 6. Data Principal Rights Under the DPDP Act, 2023
 
-Under **Sections 11 to 14 of the DPDP Act, 2023**, eligible Data Principals have the right to:
+Under the DPDP Act, 2023 (including Sections 6 and 11 to 14), eligible Data Principals have the right to:
 
 * **Right to Access Information:** Request a summary of personal data processed, processing activities undertaken, and the identities of Data Processors or third parties with whom such data has been shared.
 * **Right to Correction, Completion, Updating & Erasure:** Request correction of inaccurate or misleading personal data, completion/updating of incomplete data, or erasure of personal data no longer necessary for the specified purpose (subject to organization ownership and statutory retention obligations).
@@ -107,7 +107,7 @@ In accordance with **Section 9 of the DPDP Act, 2023**, PEWAL is a commercial B2
 
 ## 9. Changes to This Privacy Policy
 
-We may update this Privacy Policy to reflect legal, operational, or feature updates (including the future introduction of photo receipt attachments). Material updates will be published at `https://forgestacklabs.com/pewal/privacy` with a revised "Last Updated" date and notified within the PEWAL application.
+We may update this Privacy Policy to reflect legal, operational, or feature updates (including the future introduction of photo receipt attachments). Material updates will be published at `https://forgestacklabs.com/pewal/privacy` with a revised "Last Updated" date and communicated to subscribing client organizations (such as via email or in-app notice).
 
 ---
 
